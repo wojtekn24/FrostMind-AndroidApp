@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "545447532413",
+    "project_id": "frostmind-73e70",
+    "storage_bucket": "frostmind-73e70.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545447532413:android:f8720afe3d4c374fb49e14",
+        "android_client_info": {
+          "package_name": "com.frostmind"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "545447532413-67l2qc7iomntipqigvshqrb3elese5j6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.frostmind",
+            "certificate_hash": "414a03ca3fd44d4e9e411ce40ecc1a39df45e45b"
+          }
+        },
+        {
+          "client_id": "545447532413-mkppjanvt15g9subgqcr3rmjnkisnctk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2QKr85wJMUI7zGmsNXM9t7Wybo_tne44"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "545447532413-mkppjanvt15g9subgqcr3rmjnkisnctk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

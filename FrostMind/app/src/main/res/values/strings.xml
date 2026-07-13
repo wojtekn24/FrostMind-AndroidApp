@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">FrostMind</string>
+    <string name="dashboard_title">DASHBOARD</string>
+    <string name="frost_mind_button">FROST MIND</string>
+    <string name="content_desc_crystal">Crystal on floating island</string>
+    <string name="content_desc_mountains">Mountains icon</string>
+    <string name="content_desc_book">Book icon</string>
+    <string name="content_desc_star">Star icon</string>
+    <string name="content_desc_profile">Profile icon</string>
+    <string name="pause_crystallization">Pause Crystallization</string>
+    <string name="start_crystallization">Start Crystallization</string>
+    <string name="default_web_client_id">545447532413-mkppjanvt15g9subgqcr3rmjnkisnctk.apps.googleusercontent.com</string>
+</resources>
