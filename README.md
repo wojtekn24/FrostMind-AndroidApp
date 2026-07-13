@@ -72,3 +72,7 @@ FrostMind-master/
 └── functions/
     └── index.js                         # Cloud Functions: quiz generation, streak notifications
 ```
+
+!(screenshots/frost2.png)
+!(screenshots/frost3.png)
+!(screenshots/frost1.png)
